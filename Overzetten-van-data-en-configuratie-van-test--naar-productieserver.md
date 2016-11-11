@@ -1,7 +1,15 @@
-## Op de testserver
-1. Maak een script update-\<datum\>.sh in de map /home/ubuntu/odru/scripts/testserver met aanroep van update_production.sh en nieuwe en gewijzigde tabellen als parameters
-1. Script van vorige stap runnen onder ubuntu account
+## Voorbereiding
+1. Op een linux terminal met putty waarbij de Postgres poort met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Type het command ``byobu`` om een betrouwbaarder verbinding tot stand te brengen.
+1. start pgAdmin en maak verbinding met de database op beide servers.
+1. start WinSCP en maak sessies naar de testserver en de productieserver (gebruik het ODRU account).
 
+## testserver
+1. zet tomcat service uit
+1. Kopieer de volgende folders van de testserver naar de eigen PC.
+    /home/odru/mdzou_config/
+    /home/odru/extra/
+    /home/odru/deegree_workspaces
+1. zet tomcat service aan
 ### Toelichting
 Het script voert de volgende acties uit:
 * Tomcat service stoppen
