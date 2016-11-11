@@ -35,9 +35,9 @@ gebruik de volgende instellingen:
    ``mv deegree/ deegree-DATUM/``    
 1. Terminal: pak de tar.gz bestanden uit   
    ``cd /home/odru``   
-   ``tar -xzf config.tar.gz mdzou_config/``   
-   ``tar -xzf deegree.tar.gz deegree_workspaces/``   
-   ``tar -xzf extra.tar.gz extra/ ``   
+   ``tar -xzf config.tar.gz -C .``   
+   ``tar -xzf deegree.tar.gz -C .``   
+   ``tar -xzf extra.tar.gz -C .``   
 1. pgAdmin: restore de database backups van de testserver
    1. maak een database aan mdzou_author-temp
    1. restore met het backup bestand van de testserver
