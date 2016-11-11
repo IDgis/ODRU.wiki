@@ -2,7 +2,7 @@
 Het maken van een exacte kopie van database, configuratie en dus kaartbeeld van de testserver op de productie server.   
 
 ## Voorbereiding
-1. Open een linux terminal met putty waarbij de Postgres poort 5432 met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Login asl gebruiker ubuntu (=sudoer).
+1. Open een linux terminal met putty waarbij de Postgres poort 5432 met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Login als gebruiker ubuntu (=sudoer).     
 Type het command ``byobu`` om een betrouwbaarder verbinding tot stand te brengen.
 1. start pgAdmin en maak verbinding met postgres op beide servers.
 1. start WinSCP en maak sessies naar de testserver en de productieserver (gebruik het ODRU account).
