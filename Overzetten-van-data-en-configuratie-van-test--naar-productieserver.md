@@ -28,12 +28,12 @@ gebruik de volgende instellingen:
 
 ## productieserver
 1. WinSCP: kopieer de 3 tar.gz bestanden naar /home/odru
-1. Terminal: hernoem folders 
+1. Terminal: hernoem folders   
    ``cd /home/odru``   
    ``mv mdzou_config/ mdzou_config-DATUM/`` waarbij DATUM=YYYY-MM-DD bv 2016-01-23    
    ``mv extra/ extra-DATUM/``    
    ``mv deegree/ deegree-DATUM/``    
-1. Terminal: pak de tar.gz bestanden uit
+1. Terminal: pak de tar.gz bestanden uit   
    ``cd /home/odru``   
    ``tar -xzf config.tar.gz mdzou_config/``   
    ``tar -xzf deegree.tar.gz deegree_workspaces/``   
