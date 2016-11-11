@@ -58,6 +58,6 @@ mdzou_db2 en mdzou_db2-DATUM
     Pas dit script zonodig aan zodat er ook nieuwe tabellen worden gefixed.   
 1. Terminal: zet tomcat service aan
 1. Check de sites met elkaar:   
-[Test](http://odru-test.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)   
-[Productie](http://odru.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)    
+<a href="http://odru-test.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou" target="_blank">Test</a>    
+<a href="http://odru.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou" target="_blank">Productie</a>    
 Kijk vooral of de nieuwe of te updaten lagen gelijk zijn in de kaart.  
