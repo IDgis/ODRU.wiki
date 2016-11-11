@@ -23,7 +23,7 @@ gebruik de volgende instellingen:
  Format: custom   
  Encoding: UTF8   
  Rolename: postgres   
- Bestandsgrootte is ca.  mdzou_author: mdzou_db2:   
+ Bestandsgrootte is ca.  mdzou_author: 250 Kb, mdzou_db2:   Mb    
 1. Terminal: zet tomcat service aan
 
 ## productieserver
