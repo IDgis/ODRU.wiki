@@ -5,25 +5,25 @@
 
 ## testserver
 1. Terminal: zet tomcat service uit
-1. Terminal: maak tar bestanden van de volgende folders:
-    /home/odru/mdzou_config/
-    /home/odru/extra/
-    /home/odru/deegree_workspaces
-Commando's:
-```
-cd /home/odru
-tar -pczf config.tar.gz mdzou_config/
-tar -pczf deegree.tar.gz deegree_workspaces
-tar -pczf extra.tar.gz extra/ --exclude "extra/upload"
-```
-1. WinSCP: Kopieer de volgende bestanden van de testserver naar de eigen PC.
-``/home/odru/config.tar.gz``  ca. 50Mb
-``/home/odru/deegree.tar.gz`` ca. 45 Kb
-``/home/odru/extra.tar.gz``   ca. 520 Mb
+1. Terminal: maak tar bestanden van de volgende folders:   
+    /home/odru/mdzou_config/   
+    /home/odru/extra/   
+    /home/odru/deegree_workspaces   
+   Commando's:   
+   ``cd /home/odru``   
+   ``tar -pczf config.tar.gz mdzou_config/``   
+   ``tar -pczf deegree.tar.gz deegree_workspaces``   
+   ``tar -pczf extra.tar.gz extra/ --exclude "extra/upload"``   
+1. WinSCP: Kopieer de volgende bestanden van de testserver naar de eigen PC.   
+``/home/odru/config.tar.gz``  ca. 50Mb   
+``/home/odru/deegree.tar.gz`` ca. 45 Kb   
+``/home/odru/extra.tar.gz``   ca. 520 Mb   
 
 1. pgAdmin: maak backups van de database ``mdzou_author`` en ``mdzou_db2``
 gebruik de volgende instellingen:
-
+ Format: custom
+ Encoding: UTF-8
+ Rolename: postgres
 1. Terminal: zet tomcat service aan
 
 ## productieserver
