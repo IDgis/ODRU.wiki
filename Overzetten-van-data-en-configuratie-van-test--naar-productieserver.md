@@ -2,7 +2,8 @@
 Het maken van een exacte kopie van database, configuratie en dus kaartbeeld van de testserver op de productie server.   
 
 ## Voorbereiding
-1. Open een linux terminal met putty waarbij de Postgres poort 5432 met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Type het command ``byobu`` om een betrouwbaarder verbinding tot stand te brengen.
+1. Open een linux terminal met putty waarbij de Postgres poort 5432 met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Login asl gebruiker ubuntu (=sudoer).
+Type het command ``byobu`` om een betrouwbaarder verbinding tot stand te brengen.
 1. start pgAdmin en maak verbinding met postgres op beide servers.
 1. start WinSCP en maak sessies naar de testserver en de productieserver (gebruik het ODRU account).
 
@@ -14,9 +15,9 @@ Het maken van een exacte kopie van database, configuratie en dus kaartbeeld van 
     /home/odru/deegree_workspaces   
    Commando's:   
    ``cd /home/odru``   
-   ``tar -pczf config.tar.gz mdzou_config/``   
-   ``tar -pczf deegree.tar.gz deegree_workspaces/``   
-   ``tar -pczf extra.tar.gz extra/ --exclude "extra/upload"``   
+   ``sudo -u odru tar -pczf config.tar.gz mdzou_config/``   
+   ``sudo -u odru tar -pczf deegree.tar.gz deegree_workspaces/``   
+   ``sudo -u odru tar -pczf extra.tar.gz extra/ --exclude "extra/upload"``   
 1. WinSCP: Kopieer de volgende bestanden van de testserver naar de eigen PC.   
 ``/home/odru/config.tar.gz``  ca. 50Mb   
 ``/home/odru/deegree.tar.gz`` ca. 45 Kb   
@@ -33,14 +34,14 @@ gebruik de volgende instellingen:
 1. WinSCP: kopieer de 3 tar.gz bestanden naar /home/odru
 1. Terminal: hernoem folders   
    ``cd /home/odru``   
-   ``mv mdzou_config/ mdzou_config-DATUM/`` waarbij DATUM=YYYY-MM-DD bv 2016-01-23    
-   ``mv extra/ extra-DATUM/``    
-   ``mv deegree/ deegree-DATUM/``    
+   ``sudo -u odru mv mdzou_config/ mdzou_config-DATUM/`` waarbij DATUM=YYYY-MM-DD bv 2016-01-23    
+   ``sudo -u odru mv extra/ extra-DATUM/``    
+   ``sudo -u odru mv deegree/ deegree-DATUM/``    
 1. Terminal: pak de tar.gz bestanden uit   
    ``cd /home/odru``   
-   ``tar -xzf config.tar.gz -C .``   
-   ``tar -xzf deegree.tar.gz -C .``   
-   ``tar -xzf extra.tar.gz -C .``   
+   ``sudo -u odru tar -xzf config.tar.gz -C .``   
+   ``sudo -u odru tar -xzf deegree.tar.gz -C .``   
+   ``sudo -u odru tar -xzf extra.tar.gz -C .``   
 1. pgAdmin: restore de database backups van de testserver
    1. maak een database aan mdzou_author-temp (owner: postgres, encoding: UTF8)
    1. restore met het backup bestand van de testserver (rolename: postgres)
