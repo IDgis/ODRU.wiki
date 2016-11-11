@@ -45,10 +45,10 @@ gebruik de volgende instellingen:
    1. restore met het backup bestand van de testserver
 1. Terminal: zet tomcat service uit
 1. pgAdmin: hernoem databases   
-   hernoem database mdzou_author naar mdzou_author-DATUM   
-   hernoem database mdzou_db2 naar mdzou_db2-DATUM   
-   hernoem database mdzou_author-temp naar mdzou_author   
-   hernoem database mdzou_db2-temp naar mdzou_db2   
+   1. hernoem database mdzou_author naar mdzou_author-DATUM   
+   1. hernoem database mdzou_db2 naar mdzou_db2-DATUM   
+   1. hernoem database mdzou_author-temp naar mdzou_author   
+   1. hernoem database mdzou_db2-temp naar mdzou_db2   
 1. pgAdmin: fix urls in databases met het volgende script
     /home/ubuntu/odru/scripts/productionserver/fix_db_urls.sql
 1. Terminal: zet tomcat service aan
