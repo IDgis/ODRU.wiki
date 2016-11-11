@@ -1,6 +1,6 @@
 ## Voorbereiding
-1. Open een linux terminal met putty waarbij de Postgres poort met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Type het command ``byobu`` om een betrouwbaarder verbinding tot stand te brengen.
-1. start pgAdmin en maak verbinding met de database op beide servers.
+1. Open een linux terminal met putty waarbij de Postgres poort 5432 met een SSH tunnel beschikbaar wordt voor de eigen PC (pgAdmin). Doe dit zowel voor de testserver als de productieserver. Type het command ``byobu`` om een betrouwbaarder verbinding tot stand te brengen.
+1. start pgAdmin en maak verbinding met postgres op beide servers.
 1. start WinSCP en maak sessies naar de testserver en de productieserver (gebruik het ODRU account).
 
 ## testserver
@@ -12,30 +12,44 @@
    Commando's:   
    ``cd /home/odru``   
    ``tar -pczf config.tar.gz mdzou_config/``   
-   ``tar -pczf deegree.tar.gz deegree_workspaces``   
+   ``tar -pczf deegree.tar.gz deegree_workspaces/``   
    ``tar -pczf extra.tar.gz extra/ --exclude "extra/upload"``   
 1. WinSCP: Kopieer de volgende bestanden van de testserver naar de eigen PC.   
 ``/home/odru/config.tar.gz``  ca. 50Mb   
 ``/home/odru/deegree.tar.gz`` ca. 45 Kb   
 ``/home/odru/extra.tar.gz``   ca. 520 Mb   
-
 1. pgAdmin: maak backups van de database ``mdzou_author`` en ``mdzou_db2``
-gebruik de volgende instellingen:
- Format: custom
- Encoding: UTF-8
- Rolename: postgres
+gebruik de volgende instellingen:   
+ Format: custom   
+ Encoding: UTF8   
+ Rolename: postgres   
+ Bestandsgrootte is ca.  mdzou_author: mdzou_db2:   
 1. Terminal: zet tomcat service aan
 
 ## productieserver
-1. Pas zo nodig de update statements aan in /home/ubuntu/odru/scripts/productionserver/fix_db_urls.sql
-1. Maak een script update-\<datum\>.sh in de map /home/ubuntu/odru/scripts/productionserver met aanroep van update_production.sh en nieuwe en gewijzigde tabellen als parameters (identiek aan het script op de testserver)
-1. Script van vorige stap runnen onder ubuntu account
+1. WinSCP: kopieer de 3 tar.gz bestanden naar /home/odru
+1. Terminal: hernoem folders 
+   ``cd /home/odru``   
+   ``mv mdzou_config/ mdzou_config-DATUM/`` waarbij DATUM=YYYY-MM-DD bv 2016-01-23    
+   ``mv extra/ extra-DATUM/``    
+   ``mv deegree/ deegree-DATUM/``    
+1. Terminal: pak de tar.gz bestanden uit
+   ``cd /home/odru``   
+   ``tar -xzf config.tar.gz mdzou_config/``   
+   ``tar -xzf deegree.tar.gz deegree_workspaces/``   
+   ``tar -xzf extra.tar.gz extra/ ``   
+1. pgAdmin: restore de database backups van de testserver
+   1. maak een database aan mdzou_author-temp
+   1. restore met het backup bestand van de testserver
+   1. maak een database aan mdzou_db2-temp
+   1. restore met het backup bestand van de testserver
+1. Terminal: zet tomcat service uit
+1. pgAdmin: hernoem databases   
+   hernoem database mdzou_author naar mdzou_author-DATUM   
+   hernoem database mdzou_db2 naar mdzou_db2-DATUM   
+   hernoem database mdzou_author-temp naar mdzou_author   
+   hernoem database mdzou_db2-temp naar mdzou_db2   
+1. pgAdmin: fix urls in databases met het volgende script
+    /home/ubuntu/odru/scripts/productionserver/fix_db_urls.sql
+1. Terminal: zet tomcat service aan
 
-### Toelichting
-Het script voert de volgende acties uit:
-* Tomcat service stoppen
-* Backup maken van data en configuratie met datum van vandaag in bestandsnaam
-* Importeren van author db
-* Importeren van gewijzigde geo-tabellen
-* Kopiëren van Geoide service configuratie, inhoud "extra" mappen met o.a. metadata en deegree workspaces van tijdelijke map naar productiemappen.
-* Tomcat service starten
