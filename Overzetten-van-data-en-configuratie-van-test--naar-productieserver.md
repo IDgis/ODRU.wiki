@@ -43,9 +43,9 @@ gebruik de volgende instellingen:
    ``tar -xzf extra.tar.gz -C .``   
 1. pgAdmin: restore de database backups van de testserver
    1. maak een database aan mdzou_author-temp (owner: postgres, encoding: UTF8)
-   1. restore met het backup bestand van de testserver
+   1. restore met het backup bestand van de testserver (rolename: postgres)
    1. maak een database aan mdzou_db2-temp (owner: postgres, encoding: UTF8)
-   1. restore met het backup bestand van de testserver
+   1. restore met het backup bestand van de testserver (rolename: postgres)
 1. Terminal: zet tomcat service uit
 1. pgAdmin: hernoem databases   
    1. hernoem database mdzou_author naar mdzou_author-DATUM   
