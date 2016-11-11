@@ -53,11 +53,11 @@ gebruik de volgende instellingen:
 Er blijven dan alleen de volgende databases over:    
 mdzou_author en mdzou_author-DATUM   
 mdzou_db2 en mdzou_db2-DATUM   
-1. pgAdmin: fix urls in databases met het volgende script
-    /home/odru/scripts/fix_db_urls.sql
+1. pgAdmin: fix urls in databases met het volgende script    
+    ``/home/odru/scripts/fix_db_urls.sql``    
     Pas dit script zonodig aan zodat er ook nieuwe tabellen worden gefixed.   
 1. Terminal: zet tomcat service aan
 1. Check de sites met elkaar:   
-Test: ``http://odru-test.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou``   
-Productie: ``http://odru.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou``    
-Kijk vooral of de nieuwe of te updaten lagen gelijk zijn in de kaart. 
+[Test](http://odru-test.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)   
+[Productie](http://odru.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)    
+Kijk vooral of de nieuwe of te updaten lagen gelijk zijn in de kaart.  
