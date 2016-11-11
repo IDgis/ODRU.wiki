@@ -42,9 +42,9 @@ gebruik de volgende instellingen:
    ``tar -xzf deegree.tar.gz -C .``   
    ``tar -xzf extra.tar.gz -C .``   
 1. pgAdmin: restore de database backups van de testserver
-   1. maak een database aan mdzou_author-temp
+   1. maak een database aan mdzou_author-temp (owner: postgres, encoding: UTF8)
    1. restore met het backup bestand van de testserver
-   1. maak een database aan mdzou_db2-temp
+   1. maak een database aan mdzou_db2-temp (owner: postgres, encoding: UTF8)
    1. restore met het backup bestand van de testserver
 1. Terminal: zet tomcat service uit
 1. pgAdmin: hernoem databases   
