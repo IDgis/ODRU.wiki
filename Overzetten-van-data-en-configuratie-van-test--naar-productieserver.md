@@ -58,7 +58,8 @@ Er blijven dan alleen de volgende databases over:
 mdzou_author en mdzou_author-DATUM   
 mdzou_db2 en mdzou_db2-DATUM   
 1. pgAdmin: fix urls in databases met het volgende script    
-    ``/home/odru/scripts/fix_db_urls.sql``    
+    ``cd /home/ubuntu/odru/scripts/productionserver``    
+    ``/bin/sh db_fix.sh``     
     Pas dit script zonodig aan zodat er ook nieuwe tabellen worden gefixed.   
 1. Terminal: zet tomcat service aan
 1. Check de sites met elkaar:   
