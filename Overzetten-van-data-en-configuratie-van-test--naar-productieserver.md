@@ -48,6 +48,7 @@ gebruik de volgende instellingen:
    1. maak een database aan mdzou_db2-temp (owner: postgres, encoding: UTF8)
    1. restore met het backup bestand van de testserver (rolename: postgres)
 1. Terminal: zet tomcat service uit
+   1. zet Nagios meldingen eerst uit
 1. pgAdmin: hernoem databases   
    1. hernoem database mdzou_author naar mdzou_author-DATUM   
    1. hernoem database mdzou_db2 naar mdzou_db2-DATUM   
@@ -62,6 +63,7 @@ mdzou_db2 en mdzou_db2-DATUM
     ``/bin/sh db_fix.sh``     
     Pas dit script zonodig aan zodat er ook nieuwe tabellen worden gefixed.   
 1. Terminal: zet tomcat service aan
+   1. zet Nagios meldingen weer aan 
 1. Check de sites met elkaar:   
 [Test](http://odru-test.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)   
 [Productie](http://odru.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)   
