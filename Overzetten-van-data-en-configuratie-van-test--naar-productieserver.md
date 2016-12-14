@@ -36,7 +36,7 @@ gebruik de volgende instellingen:
    ``cd /home/odru``   
    ``sudo -u odru mv mdzou_config/ mdzou_config-DATUM/`` waarbij DATUM=YYYY-MM-DD bv 2016-01-23    
    ``sudo -u odru mv extra/ extra-DATUM/``    
-   ``sudo -u odru mv deegree/ deegree-DATUM/``    
+   ``sudo -u odru mv deegree_workspaces/ deegree_workspaces-DATUM/``    
 1. Terminal: pak de tar.gz bestanden uit   
    ``cd /home/odru``   
    ``sudo -u odru tar -xzf config.tar.gz -C .``   
