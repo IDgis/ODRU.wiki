@@ -12,3 +12,5 @@ Hieronder een overzicht met tabellen met een link naar de testserver in één of
 * toepassing_bg_odru
 * toepassing_og_odru
 * waardevolle_bomen (in deze tabel ontbreekt nog 'http://odru(-test).gispubliek' in de link!)
+* toepassing_bg_odru2
+* lood_p95_amut_flyer
