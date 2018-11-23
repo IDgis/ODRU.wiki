@@ -2,7 +2,6 @@ Hieronder een overzicht met tabellen met een link naar de testserver in één of
 
 * bfk_odru
 * bunnik_welstand (3 kolommen)
-* bussum_ir_luchtfoto
 * gemeentelijke_monumenten
 * hw_gemeenten
 * hw_provincie
