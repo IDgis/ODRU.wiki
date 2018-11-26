@@ -5,11 +5,12 @@ Hieronder een overzicht met tabellen met een link naar de testserver in één of
 * gemeentelijke_monumenten
 * hw_gemeenten
 * hw_provincie (2 kolommen)
+* lood_p95_amut_flyer
 * ontgraving_bg_odru
+* ontgraving_bg_odru2
 * ontgraving_og_odru
 * rijksmonumenten
 * toepassing_bg_odru
-* toepassing_og_odru
-* waardevolle_bomen (in deze tabel ontbreekt nog 'http://odru(-test).gispubliek' in de link!)
 * toepassing_bg_odru2
-* lood_p95_amut_flyer
+* toepassing_og_odru
+* waardevolle_bomen (bij 'foto_k' geen 'http://odru(-test).gispubliek' voor rest vd url!)
