@@ -4,7 +4,7 @@ Hieronder een overzicht met tabellen met een link naar de testserver in één of
 * bunnik_welstand (3 kolommen)
 * gemeentelijke_monumenten
 * hw_gemeenten
-* hw_provincie (2 kolommen)
+* hw_provincie
 * lood_p95_amut_flyer
 * ontgraving_bg_odru
 * ontgraving_bg_odru2
