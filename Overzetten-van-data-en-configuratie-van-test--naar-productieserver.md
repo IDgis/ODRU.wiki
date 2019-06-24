@@ -55,18 +55,18 @@ gebruik de volgende instellingen:
    1. hernoem database mdzou_db2 naar mdzou_db2-DATUM   
    1. hernoem database mdzou_author-temp naar mdzou_author   
    1. hernoem database mdzou_db2-temp naar mdzou_db2   
-1. pgAdmin: verwijder de voorlaatste database kopiëen   
-Er blijven dan alleen de volgende databases over:    
-mdzou_author en mdzou_author-DATUM   
-mdzou_db2 en mdzou_db2-DATUM   
 1. pgAdmin: fix urls in databases met het volgende script    
     ``cd /home/ubuntu/odru/scripts/productionserver``    
     ``/bin/sh db_fix.sh``     
     Pas dit script zonodig aan zodat er ook nieuwe tabellen worden gefixed.   
 1. Terminal: zet tomcat service aan
    1. zet Nagios meldingen weer aan 
+1. pgAdmin: verwijder de voorlaatste database kopiëen   
+Er blijven dan alleen de volgende databases over:    
+mdzou_author en mdzou_author-DATUM   
+mdzou_db2 en mdzou_db2-DATUM   
 1. Checks
-   1. Vergelijk de sites met elkaar:   
+1. Vergelijk de sites met elkaar:   
        [Test](http://odru-test.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)   
        [Productie](http://odru.gispubliek.nl/mdzou_basis/client/client.jsp?context=mdzou&guiconfig=mdzou)   
        Kijk vooral of de nieuwe of te updaten lagen gelijk zijn in de kaart.  
