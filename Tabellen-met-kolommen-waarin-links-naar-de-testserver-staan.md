@@ -1,6 +1,7 @@
 Hieronder een overzicht met tabellen met een link naar de testserver in één of meer kolommen. Deze links moet gaan verwijzen naar de productieserver bij het overzetten van deze tabellen.
 
 * bfk_odru
+* bkk_leerdam_zederik
 * bunnik_welstand (3 kolommen)
 * gemeentelijke_monumenten
 * hw_gemeenten
